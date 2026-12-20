@@ -13,22 +13,22 @@ I've spent much of my life being the 'tech guy' among family and friends, having
 - Software Development and Application Support
 
 ## Featured Projects
-My projects are still currently underway, so please bare with me as they get added!
+My projects are still currently underway, so please bear with me as they get added!
 
 ### [Web-Based Point-of-Sale Security and Forensics Study](https://github.com/thedhandelion/Study-POS_Misconfiguration_Security)
 My university dissertation.
 An empirical investigation into misconfiguration-driven security and forensic risks in web-based POS deployments for Small-and-Medium Enterprises.
 
 ### Python Quote-Generation Tool (and Technical Support)
-[Completed - Repo to-be-created].
-Freelance software development.
-Development of a Python-based quote-generation tool for a business.
-Ongoing technical support - troubleshooting, crash diagnostics, and additional feature implementations. 
+[Completed - Repo to-be-created].  
+Freelance software development.  
+Development of a Python-based quote-generation tool for a business.  
+Ongoing technical support - troubleshooting, crash diagnostics, and additional feature implementations.  
 
 ### Item-Pricing Tool Web Application (for a charity shop)
-[Ongoing - Repo to-be-created].
-Freelance software development.
-Ongoing development of a Django-based Web App designed to make item-pricing more efficient and consistent.
+[Ongoing - Repo to-be-created].  
+Freelance software development.  
+Ongoing development of a Django-based Web App designed to make item-pricing more efficient and consistent.  
 
 ## Other Projects
 Again, still either in-progress or on the to-do list! 
