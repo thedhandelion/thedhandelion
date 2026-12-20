@@ -1,9 +1,9 @@
 # Only me!
 ![Harry_Enfield-Only_Me](assets/Only_Me.gif)
 
-I am a First Class Cyber Security and Digital Forensics graduate with a keen interest in understanding how technology works, solving technical problems, and building practical solutions.
+Hi! I'm Dhani. I am a First Class Cyber Security and Digital Forensics graduate with a keen interest in understanding how technology works, solving technical problems, and building practical solutions.
 
-I've spent much of my life being the 'tech guy' among family and friends, having built several PCs, upgraded laptops, and repaired consoles. More recently, I have been doing some software development - building Python applications and providing technical support for them - as well as continuing my own research and home experiments across security and forensics.
+I've spent much of my life being the 'tech guy' among family and friends, having built several PCs, upgraded laptops, and repaired consoles! More recently, I have been doing some software development - building Python applications and providing technical support for them - as well as continuing my own research and home experiments across security and forensics.
 
 ## Areas of Interest
 - Application Security
