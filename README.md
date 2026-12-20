@@ -1,5 +1,5 @@
 # Only me!
-![Harry_Enfield-Only_Me](assets/images/Only_Me.gif)
+![Harry_Enfield-Only_Me](/assets/images/Only_Me.gif)
 
 I am a First Class Cyber Security and Digital Forensics graduate with a keen interest in understanding how technology works, solving technical problems, and building practical solutions.
 
